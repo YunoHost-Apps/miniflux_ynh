@@ -5,7 +5,7 @@ name = "Miniflux"
 description.en = "Minimalist and opinionated RSS feed reader"
 description.fr = "Agrégateur de flux RSS minimaliste"
 
-version = "2.3.5~ynh1"
+version = "2.3.6~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -56,12 +56,12 @@ ram.runtime = "60M"
         extract = false
         rename = "miniflux"
 
-        amd64.url = "https://github.com/miniflux/v2/releases/download/2.3.5/miniflux-linux-amd64"
-        amd64.sha256 = "19cddcf53c9a052ee5c1855b4204b53719f89a51143f69f1a264388e98e08cfd"
-        arm64.url = "https://github.com/miniflux/v2/releases/download/2.3.5/miniflux-linux-arm64"
-        arm64.sha256 = "7b6e457d4122c6afc269b38f57ebae5aef19e87a61bb3a1e4ba0f7c8fcd708d7"
-        armhf.url = "https://github.com/miniflux/v2/releases/download/2.3.5/miniflux-linux-armv7"
-        armhf.sha256 = "c5e32de2a98dd30da97c31121a0244ee0e8718a1d0012733746eb619e2103cb9"
+        amd64.url = "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-amd64"
+        amd64.sha256 = "20e948ec79518c5b965482eff4f94c6238780650f04c71a75e7e5184de898230"
+        arm64.url = "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-arm64"
+        arm64.sha256 = "c47768df0610b5293edb7b10675b66efe9d5c9899b1076d51a3585a1a00d9614"
+        armhf.url = "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv7"
+        armhf.sha256 = "7599846ab2d13607dc3cdbba93f3d9bb6813db22fc741e335187a5ab4b0d3a8a"
         
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.amd64 = "^miniflux-linux-amd64$"
