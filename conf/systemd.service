@@ -6,7 +6,11 @@ After=network.target postgresql.service
 [Service]
 Type=notify
 User=__APP__
-Group=__APP__
+# The Unix socket is only reachable by the app and by NGINX (www-data)
+Group=www-data
+SupplementaryGroups=__APP__
+RuntimeDirectory=__APP__
+RuntimeDirectoryMode=0750
 EnvironmentFile=__INSTALL_DIR__/miniflux.conf
 ExecStart=__INSTALL_DIR__/miniflux -c __INSTALL_DIR__/miniflux.conf
 StandardOutput=append:/var/log/__APP__/__APP__.log
