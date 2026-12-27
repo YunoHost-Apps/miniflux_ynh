@@ -6,7 +6,6 @@ After=network.target postgresql.service
 [Service]
 Type=notify
 User=__APP__
-# The Unix socket is only reachable by the app and by NGINX (www-data)
 Group=www-data
 SupplementaryGroups=__APP__
 RuntimeDirectory=__APP__
