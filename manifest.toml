@@ -5,7 +5,7 @@ name = "Miniflux"
 description.en = "Minimalist and opinionated RSS feed reader"
 description.fr = "Agrégateur de flux RSS minimaliste"
 
-version = "2.3.7~ynh1"
+version = "2.3.7~ynh2"
 
 maintainers = ["eric_G"]
 
